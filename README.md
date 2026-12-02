@@ -1,0 +1,1 @@
+This repository is created for Deep Learning class HW3 Question 3. The baseline notebook belongs to Prof. Chinmay Hegde. In this assignment, baseline Qwen2.5-0.5B model is supervised fine-tuned by using LoRA to do some basic arithmetic.
